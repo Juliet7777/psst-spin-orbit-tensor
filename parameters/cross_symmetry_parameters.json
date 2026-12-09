@@ -1,0 +1,96 @@
+{
+  "description": "Cross-symmetry prototype PSST parameters across 3D Oh CsPbBr3, 2D D3d 1T-PtSe2, and 2D D4h Cs2SnI4 (Main Text Fig. 5 & Eq. 10; Supplementary Note 8 & Supplementary Table 10).",
+  "units": {
+    "couplings": "eV",
+    "lambda_theta": "rad^-2"
+  },
+  "CsPbBr3_Oh": {
+    "parent_group": "Oh",
+    "k_point": "R",
+    "CB": {
+      "doublet": "Gamma6-",
+      "c_par": -5.3053,
+      "c_perp": 4.8406,
+      "c_Q": 2.5623,
+      "R2_lin_all_paths": 0.9891,
+      "N_train_learning_curve": 3,
+      "R2_log_median_N3": 0.973,
+      "g_par_over_g_perp": 1.02,
+      "median_spin_error_deg": 1.0
+    },
+    "VB": {
+      "doublet": "Gamma6+",
+      "c_par": -5.9965,
+      "c_perp": 2.6061,
+      "c_Q": 0.1796,
+      "R2_lin_all_paths": 0.9859,
+      "N_train_learning_curve": 3,
+      "R2_log_median_N3": 0.976,
+      "g_par_over_g_perp": 1.0,
+      "median_spin_error_deg": 1.0
+    }
+  },
+  "1T_PtSe2_D3d": {
+    "parent_group": "D3d",
+    "k_point": "Gamma",
+    "VB1": {
+      "doublet": "jz = +-3/2 (Gamma5+ + Gamma6+)",
+      "c_A1": 2.01,
+      "c_A2": 5.88,
+      "c_z": 0.0,
+      "pure_fz_splitting_meV": 0.14,
+      "R2_lin_all_paths": 0.965,
+      "N_train_learning_curve": 3,
+      "R2_log_median_N3": 0.931,
+      "g_par_over_g_perp": 0.14
+    },
+    "VB2": {
+      "doublet": "jz = +-1/2 (Gamma4+)",
+      "c_z": 7.64,
+      "c_perp": 2.13,
+      "c_tri": -1.02,
+      "pure_fz_splitting_meV": 73.0,
+      "R2_lin_all_paths": 0.921,
+      "median_spin_error_deg": 21.7
+    },
+    "VB3": {
+      "doublet": "jz = +-1/2 (Gamma4+)",
+      "c_z": 12.73,
+      "c_perp": 0.65,
+      "c_tri": -1.53,
+      "pure_fz_splitting_meV": 105.0,
+      "R2_lin_all_paths": 0.927,
+      "median_spin_error_deg": 4.2,
+      "median_spin_error_flipped_ctri_deg": 27.6
+    }
+  },
+  "Cs2SnI4_D4h": {
+    "parent_group": "D4h",
+    "k_point": "Gamma",
+    "CB": {
+      "c_zd": 1.3604,
+      "c_zc": 1.351,
+      "c_perp": 11.846,
+      "c_par": -7.6797,
+      "lambda_theta": 7.0068,
+      "R2_lin_all_paths": 0.9207,
+      "N_train_learning_curve": 5,
+      "R2_log_median_N5": 0.844,
+      "g_par_over_g_perp": 0.33,
+      "median_spin_error_bare_deg": 7.1,
+      "median_spin_error_with_G_deg": 3.0
+    },
+    "VB": {
+      "c_zd": 1.9382,
+      "c_zc": 0.4876,
+      "c_perp": 3.3338,
+      "c_par": -4.961,
+      "lambda_theta": 7.2855,
+      "R2_lin_all_paths": 0.9197,
+      "N_train_learning_curve": 5,
+      "R2_log_median_N5": 0.859,
+      "g_par_over_g_perp": 1.01,
+      "median_spin_error_with_G_deg": 4.2
+    }
+  }
+}

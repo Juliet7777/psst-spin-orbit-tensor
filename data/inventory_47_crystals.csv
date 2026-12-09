@@ -1,0 +1,48 @@
+label,halide,space_group,database_id,source,n_layers,centrosymmetric,dataset_role,alpha_CB_DFT_eVA,alpha_CB_PSST_eVA,alpha_VB_DFT_eVA
+"Bis(3,4-dichlorobut-3-en-1-ammonium) lead bromide",Br,P-1,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+2353913,Br,P2_1/c,CCDC 2353913,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(3-butylidyne-1-ammonium) lead bromide,Br,P2_1/c,235,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0001
+"Bis(1,2-diiodo-but-1-en-4-ammonium) lead bromide",Br,P-1,236,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0002
+Bis(cyclopropylammonium) lead bromide,Br,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(cyclobutylammonium) lead bromide,Br,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+S-1-(1-naphthyl)ethylammonium lead bromide,Br,P2_1,,Liang_TableS2,1,N,active_validation,1.1465,1.30899,0.2917
+R-1-(1-naphthyl)ethylammonium lead bromide,Br,P2_1,,Liang_TableS2,1,N,active_validation,1.1972,1.30877,0.2924
+1-(1-naphthyl)ethylammonium lead bromide,Br,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0001
+Di(S‑2‑methylbutylammonium) lead bromide,Br,P2_1,,Liang_TableS2,1,N,active_validation,0.0315,0.02275,0.0118
+Di(S‑4‑nitromethylbenzylammonium) lead bromide hydrate,Br,P2_1,,Liang_TableS2,1,N,active_validation,1.3747,1.53736,0.5212
+Bis(Phenylmethylammonium) lead bromide,Br,Cmc2_1,,Liang_TableS2,1,N,active_validation,0.0224,0.00603,0.0367
+Bis(2-ethyl-hexylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0002
+bis(1-methyl-butylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,1e-05,0.0001
+2-hydroxyethylammonium lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+"1,8-octyldiammonium lead iodide",I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0001
+"1,6-diaminohexane lead iodide",I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0,0.0,0.0
+Bis(4-chlorophenylmethylammonium) lead iodide,I,P2_1,,Liang_TableS2,1,N,active_validation,0.0781,0.09318,0.0738
+Bis(4-fluorophenethylammonium) lead iodide,I,P2_1/c,224,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+2353914,I,P2_1/c,CCDC 2353914,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Benzodiimidazolium lead iodide,I,C2/m,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0002
+Bis(3-propanolammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(naphthaleneoxypropylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0002
+Bis(perylenoxyethylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0002
+Bis(5-methoxynaphthaleneoxyhexylammonium) lead iodide,I,P-1,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(cyclopropylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0
+Bis(cyclobutylammonium) lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0001
+Bis(ethanolammonium) lead iodide,I,P2_1/c,500,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(1-pyrenebutammonium) lead iodide (2D),I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+2-(2-bromophenyl)ethylammonium lead iodide,I,P2_1,,Liang_TableS2,1,N,active_validation,0.6971,0.68595,0.2276
+4-fluorophenethylammonium lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0001
+1-methyl-hexylammonium lead iodide,I,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0002,0.0,0.0002
+Bis(phenylmethylammonium) lead chloride,Cl,Cmc2_1,,Liang_TableS2,1,N,active_validation,0.9773,1.07067,0.16
+Bis(cyclopropylammonium) lead chloride,Cl,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+Bis(cyclobutylammonium) lead chloride,Cl,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+"Bis(2,2′-bithiophene) lead chloride",Cl,P2_1/c,,Liang_TableS2,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+233_884,Br,P-1,233,Prev_2dn1,1,Y,centrosymmetric_control,0.0001,0.0,0.0001
+532_2298_MBPA,Br,Aea2,,Prev_2dn1,2,N,active_validation,2.46947,2.71248,0.51344
+634_2594_MC4PB,Br,Pbcn,,Prev_2dn1,2,Y,active_validation,2.05824,2.20518,0.33638
+7_223_NMAPbBr,Br,Cmc2_1,,Prev_Blind,1,N,active_validation,1.0322,1.18817,0.2356
+C9DA,I,Cc,202,,1,N,newly_screened_iodide,0.11417,0.09817,0.02043
+3AMPY,I,Pc,208,,2,N,newly_screened_iodide,0.78229,1.14473,0.46016
+4AMPY,I,Pc,212,,1,N,newly_screened_iodide,0.26184,0.26917,0.16406
+4AMP,I,Pc,269,,1,N,newly_screened_iodide,0.14315,0.111,0.11338
+S4NH3MBA,I,P2_12_12_1,462,,2,N,newly_screened_iodide,0.22196,0.00486,0.05666
+S2MeBA,I,P2_1,484,,1,N,newly_screened_iodide,0.0461,0.05424,0.02728
+MC3I,I,Aea2,514,,1,N,newly_screened_iodide,2.50239,2.67479,0.88437

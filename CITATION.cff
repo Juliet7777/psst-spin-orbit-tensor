@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or the calibrated PSST parameters, please cite the accompanying manuscript."
+title: "PSST: Parent-Symmetry Spin-Orbit Tensor Framework"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+authors:
+  - family-names: Zhang
+    given-names: Zhaoyang
+    affiliation: School of Physics, Beihang University
+  - family-names: Liang
+    given-names: Deyang
+    affiliation: School of Physics, Beihang University
+  - family-names: Pan
+    given-names: Zheng
+    affiliation: School of Physics, Beihang University
+  - family-names: Song
+    given-names: Ruyi
+    affiliation: Thomas Lord Department of Mechanical Engineering and Materials Science, Duke University
+  - family-names: Zhao
+    given-names: Rundong
+    affiliation: School of Physics, Beihang University
+keywords:
+  - spin-orbit coupling
+  - Rashba-Dresselhaus spin splitting
+  - spin texture
+  - hybrid halide perovskites
+  - symmetry projection
+  - hidden spin polarization

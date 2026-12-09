@@ -1,0 +1,120 @@
+{
+  "description": "DFT four-band diagnostics and basis-invariant hidden-spin observables across five experimental chiral orthorhombic bilayers (Main Text Table 1, Figs. 3-4; Supplementary Tables 7-9).",
+  "crystals": [
+    {
+      "label": "S4NH3MBA",
+      "formula": "(C8H14N2)PbI4",
+      "space_group": "P2_12_12_1",
+      "hybrid3_id": 1883,
+      "regime": "unlocked",
+      "b_minus_pred_eVA": 0.396,
+      "b_minus_dft_eVA": 0.381,
+      "Delta_Gamma_meV": 21.97,
+      "tau_x_Gamma": null,
+      "t0_meV": 5.33,
+      "t_SOC_meV": 9.6,
+      "t_source": "Gamma-constrained four-band fit",
+      "k_max_invA": 0.05,
+      "dE_intra_max_meV": 18.4
+    },
+    {
+      "label": "(R-3IMPyrr)2PbI4",
+      "formula": "(C5H11IN)2PbI4",
+      "space_group": "P2_12_12",
+      "hybrid3_id": 3338,
+      "regime": "unlocked",
+      "b_minus_pred_eVA": 1.708,
+      "b_minus_dft_eVA": 1.809,
+      "Delta_Gamma_meV": 2.71,
+      "tau_x_Gamma": -0.259,
+      "t0_meV": 0.35,
+      "t_SOC_meV": 1.31,
+      "t_source": "Gamma-point Hellmann-Feynman Eq. (S8)",
+      "k_max_invA": 0.005,
+      "dE_intra_max_meV": 2.7
+    },
+    {
+      "label": "(R-4ClMBA)2PbBr4",
+      "formula": "(C8H11ClN)2PbBr4",
+      "space_group": "P2_12_12_1",
+      "hybrid3_id": 1879,
+      "regime": "unlocked",
+      "b_minus_pred_eVA": 0.769,
+      "b_minus_dft_eVA": 0.69,
+      "Delta_Gamma_meV": 0.92,
+      "tau_x_Gamma": 0.238,
+      "t0_meV": 0.11,
+      "t_SOC_meV": 0.45,
+      "t_source": "Gamma-point Hellmann-Feynman Eq. (S8)",
+      "k_max_invA": 0.01,
+      "dE_intra_max_meV": 0.8
+    },
+    {
+      "label": "(R-3IMP)2PbI4",
+      "formula": "(C6H13IN)2PbI4",
+      "space_group": "P2_12_12",
+      "hybrid3_id": 3332,
+      "regime": "quenched",
+      "b_minus_pred_eVA": 1.225,
+      "b_minus_dft_eVA": 1.189,
+      "Delta_Gamma_meV": 17.11,
+      "tau_x_Gamma": 0.9997,
+      "t0_meV": 8.55,
+      "t_SOC_meV": 0.22,
+      "t_source": "Gamma-point Hellmann-Feynman Eq. (S8)",
+      "k_max_invA": 0.01,
+      "dE_intra_max_meV": 0.5,
+      "hidden_spin_checks": [
+        {
+          "k_invA": 0.01,
+          "lambda_dft": 0.743,
+          "L_dft": 0.834,
+          "L_model": 0.812
+        },
+        {
+          "k_invA": 0.03,
+          "lambda_dft": 0.752,
+          "L_dft": 0.99,
+          "L_model": 0.973
+        }
+      ]
+    },
+    {
+      "label": "(S-MBA)2PbI4",
+      "formula": "(C8H12N)2PbI4",
+      "space_group": "P2_12_12_1",
+      "hybrid3_id": 1587,
+      "regime": "quenched",
+      "b_minus_pred_eVA": 0.817,
+      "b_minus_dft_eVA": 0.864,
+      "Delta_Gamma_meV": 2.08,
+      "tau_x_Gamma": 0.9999,
+      "t0_meV": 1.04,
+      "t_SOC_meV": 0.015,
+      "t_source": "Gamma-point Hellmann-Feynman Eq. (S8)",
+      "k_max_invA": 0.01,
+      "dE_intra_max_meV": 0.1,
+      "hidden_spin_checks": [
+        {
+          "k_invA": 0.01,
+          "lambda_dft": 0.807,
+          "L_dft": 0.993,
+          "L_model": 0.993
+        },
+        {
+          "k_invA": 0.03,
+          "lambda_dft": 0.807,
+          "L_dft": 1.0,
+          "L_model": 0.999
+        }
+      ],
+      "interdoublet_check_k0024": {
+        "k_invA": 0.024,
+        "isolated_monolayer_dE_meV": 40.75,
+        "bulk_interdoublet_dE_meV": 41.09,
+        "bulk_intradoublet_lower_meV": 0.06,
+        "bulk_intradoublet_upper_meV": 0.02
+      }
+    }
+  ]
+}
